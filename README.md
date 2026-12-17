@@ -6,7 +6,7 @@
 
 ## 💡 About Me
 
-* 💼 2+ years experience in **Android Development**
+* 💼 3+ years experience in **Android Development**
 * 🔥 Specialized in **Kotlin Multiplatform (KMM)** for cross-platform apps
 * ⚡ Strong in **Jetpack Compose, MVVM, Clean Architecture**
 * 🌐 Experienced in building **API-driven apps using Ktor**
